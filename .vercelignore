@@ -1,0 +1,11 @@
+# Note: If you want a frontend-only Vercel deploy, you can ignore the backend files.
+# For a full-stack Vercel deploy (FastAPI under `/api`), keep backend files included.
+.vercel/
+.env
+.env.*
+orphancare360_db.json
+child_risk_model.joblib
+venv/
+.venv/
+__pycache__/
+*.log

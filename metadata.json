@@ -1,0 +1,8 @@
+{
+  "name": "OrphanageCare360",
+  "description": "A production-ready orphanage management platform with explainable, offline AI for resource prediction, health monitoring, and attendance tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
